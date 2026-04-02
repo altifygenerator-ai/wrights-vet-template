@@ -51,7 +51,7 @@ export default function Hero() {
         <div className="relative overflow-hidden rounded-[2rem] bg-white shadow-xl ring-1 ring-slate-200">
           <div className="relative aspect-[4/5] w-full">
             <Image
-              src="/girlndogvet.webp"
+              src="/drwright'.jpg"
               alt="Veterinary care"
               fill
               className="object-cover"

@@ -44,4 +44,18 @@ export const site = {
     "Clear communication and easy contact options",
     "Service designed for busy pet owners",
   ],
+  reviews: [
+  {
+    image: "/reviews/review1.png",
+    alt: "Facebook review from local client",
+  },
+  {
+    image: "/reviews/review2.png",
+    alt: "Happy customer review screenshot",
+  },
+  {
+    image: "/reviews/review3.png",
+    alt: "5 star veterinary review",
+  },
+],
 };
